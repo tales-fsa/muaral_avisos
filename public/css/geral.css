@@ -1,0 +1,170 @@
+html, body{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  div.container{
+    min-height: 100dvh;
+  }
+
+   body > header{
+    padding: 0px 20px;
+    /* display: flex; */
+    /* justify-content: space-between; */
+    /* align-items: flex-end; */
+    box-shadow: 0px 0px 10px #0005;
+  }
+/*
+  body > header > nav{
+    display: flex;
+    gap: 10px;
+  }
+
+  body > header > nav > a{
+    text-decoration: none;
+    color: blue;
+  }
+
+  body > header > nav > a:hover{
+    text-decoration: underline;
+  } */
+
+  .container-cards{
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+    align-items: center;
+
+  }
+
+  .card-aviso{
+    border: 1px solid rgb(193, 193, 193);
+    border-radius: 10px;
+    overflow: hidden;
+    width: 400px;
+    height: 490px;
+    margin-bottom: 20px;
+    box-shadow: 0px 0px 10px #0002;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+  }
+
+  .card-aviso *{
+    margin: 0px;
+    padding: 0px;
+  }
+
+  .card-aviso > header, .card-aviso > footer{
+    padding: 5px 10px;
+    background-color: lightgray;
+  }
+
+  .card-aviso > header {
+    font-size: 1.3em;
+    border-bottom: 1px solid;
+  }
+
+  .card-aviso > main{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .img{
+    width: 380px;
+    height: 214px;
+    border: 1px solid rgb(209, 207, 207);
+    border-radius: 12px;
+    box-sizing: border-box;
+    margin-bottom: 5px;
+    overflow: hidden;
+  }
+
+  .descricao{
+    width: 380px;
+    height: 150px;
+    border: 1px solid rgb(209, 207, 207);
+    border-radius: 12px;
+    box-sizing: border-box;
+    padding: 5px;
+  }
+
+  .card-aviso > footer {
+    border-top: 1px solid;
+    font-size: .8em;
+    display: flex;
+    justify-content: flex-end;
+    gap: 5px;
+    text-transform: lowercase;
+    padding: 12px;
+  }
+
+  .card-aviso a{
+    text-decoration: none;
+  }
+
+  /* .header-nav{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    align-items: flex-end;
+    width: 100%;
+  }
+
+  .header-nav a{
+    text-decoration: none;
+    color: black;
+  }
+
+  .header-nav a:hover{
+    text-decoration: underline;
+  } */
+
+  .pagination {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+.pagination li {
+    margin: 0 5px;
+}
+
+.pagination a, .pagination span {
+    display: inline-block;
+    padding: 8px 12px;
+    font-size: 14px; /* Ajuste o tamanho da fonte */
+    color: #007bff;
+    text-decoration: none;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+}
+
+.pagination a:hover, .pagination a:focus {
+    background-color: #e9ecef;
+}
+
+.pagination .active span {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+  /* .card-aviso .palavras-chave{
+    margin-top: 10px;
+    font-size: .8em;
+  } */
+  /*
+  .alert{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: darkgray;
+    padding: 5px 10px;
+    box-shadow: 0px 0px 10px #0005;
+  } */
